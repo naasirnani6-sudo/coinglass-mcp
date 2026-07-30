@@ -215,7 +215,7 @@ app.all("/mcp", async (req, res) => {
 // ── HEALTH ────────────────────────────────────────────────────
 app.get("/", (req, res) => {
   res.json({ status:"running", server:"Coinglass 7-Rules MCP",
-    mcp_url:`${req.protocol}://${req.get("host")}/mcp`,
+    mcp_url:`https://${req.get("host")}/mcp`,
     tools:["analyze_7rules","get_netflow","get_liquidation_map","scan_signals"] });
 });
 
