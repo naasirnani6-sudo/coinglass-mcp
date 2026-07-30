@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: coinglass-mcp
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: CG_API_KEY
+        value: eaeeadd6aff544cd913999bfc192a4aa
+      - key: PORT
+        value: 3000
